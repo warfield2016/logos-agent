@@ -10,7 +10,7 @@
 
 ## Phase 0 — Pre-flight (status: ✅ complete 2026-05-24)
 
-- [x] Rust workspace at `/Users/warfield/Python experiments/logos-agent/` compiles clean
+- [x] Rust workspace at the repository root compiles clean
 - [x] 21 default skill stubs registered in dispatcher
 - [x] `agent-skill-sdk` v0.1 public crate with `Skill` trait + handles + macro
 - [x] `agent-core` cdylib with `extern "C" agent_*` FFI surface
@@ -374,7 +374,6 @@ Draft the PR body now, not at submission time:
 - [ ] Thank deployers individually
 - [ ] Cross-publish the binding spec to A2A community as merged reference implementation
 - [ ] Update Logos forum threads with link to merged PR
-- [ ] Update CLAUDE memory: `LP-0008 won 2026-MM-DD; standards-author position secured`
 - [ ] Repurpose ~60% of code for Pulse trading-terminal skill SDK
 
 ---
